@@ -1,0 +1,14 @@
+{
+  "model_version": "v32",
+  "design_id": "stocking",
+  "revision": "50083627521a82b468c3b2121b65c0e3999ec5c12720117676c777769f5588e6",
+  "generated": true,
+  "source_image": "product/references/generated/exec-6b08ff4b-b0d9-4947-833e-29a7e92fe661.png",
+  "camera_reference": "product/references/uploads/20261127T020110755Z-1-image.png",
+  "pixel_size": [
+    1448,
+    1086
+  ],
+  "aspect_ratio": "4:3",
+  "note": "AI产品展示图；几何及装配以当前CAD模型为准。"
+}

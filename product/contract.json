@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "artifact_level": "standalone_part",
+  "deliverable_intent": "visual_draft",
+  "summary": "依据参考图的圣诞袜笔筒第一版外观模型",
+  "required_interfaces": [],
+  "external_references": [
+    {
+      "id": "sock_reference",
+      "source": "user_requested",
+      "description": "用户提供的袜形笔筒照片",
+      "path": "product/references/uploads/20261126T094654925Z-1-image.png"
+    }
+  ],
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "pen_holder",
+        "design_id": "stocking",
+        "description": "圣诞袜笔筒",
+        "delivery_target": "visual_review",
+        "interface_ids": [],
+        "reference_ids": [
+          "sock_reference"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}

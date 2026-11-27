@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "body",
+      "label": "body",
+      "cells": [
+        {
+          "id": "body",
+          "target": "body",
+          "order": 0,
+          "path": "design/stocking/source/parts/body/000-body.py",
+          "sha256": "428ff53d298ea6613a645a9d69cf18124361ca9ebba73f1508d8b26fb4e6d69e"
+        }
+      ],
+      "dependencies": [
+        "bell"
+      ]
+    },
+    {
+      "id": "cuff",
+      "label": "cuff",
+      "cells": [
+        {
+          "id": "cuff",
+          "target": "cuff",
+          "order": 0,
+          "path": "design/stocking/source/parts/cuff/000-cuff.py",
+          "sha256": "8387f41b117bd373e576356bc154d8a990dd0ef90f0918b774cc81f966bd20dc"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "bow",
+      "label": "bow",
+      "cells": [
+        {
+          "id": "bow",
+          "target": "bow",
+          "order": 0,
+          "path": "design/stocking/source/parts/bow/000-bow.py",
+          "sha256": "8c653a8092e8a4cddab0a0d2051fbc7ec963da6c54268330806c361b2e47348d"
+        }
+      ],
+      "dependencies": [
+        "bell",
+        "body",
+        "cuff"
+      ]
+    },
+    {
+      "id": "bell",
+      "label": "bell",
+      "cells": [
+        {
+          "id": "bell",
+          "target": "bell",
+          "order": 0,
+          "path": "design/stocking/source/parts/bell/000-bell.py",
+          "sha256": "275661b173abc0b3fa292ef436fd6177a119a2d864382136ddf41adebf2d5f3d"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "tail_left",
+      "label": "tail_left",
+      "cells": [
+        {
+          "id": "tail_left",
+          "target": "tail_left",
+          "order": 0,
+          "path": "design/stocking/source/parts/tail_left/000-tail_left.py",
+          "sha256": "cd9f70ce4aa3af30d712197435f43bb6b3b29c37ef51872452fc1898963c5dd1"
+        }
+      ],
+      "dependencies": [
+        "bow",
+        "body"
+      ]
+    },
+    {
+      "id": "tail_right",
+      "label": "tail_right",
+      "cells": [
+        {
+          "id": "tail_right",
+          "target": "tail_right",
+          "order": 0,
+          "path": "design/stocking/source/parts/tail_right/000-tail_right.py",
+          "sha256": "1779d5d5d7cab9c99fbfb9b708518091869d7985be8c0f7a7daa3bbcdde38d24"
+        }
+      ],
+      "dependencies": [
+        "bow",
+        "body"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "sock_body",
+      "target": "body",
+      "label": "饱满圆润袜身",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "8a378242a0979428ca641764ed66f59020a2c390a43fe013768fcd263db444a0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "cuff",
+      "target": "cuff",
+      "label": "饱满弧面袜口 v8",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "503692d81e095563ae96adfcbe393471e374b88858afe4c6f772db774697b97f",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          111.5
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bow",
+      "target": "bow",
+      "label": "圆润外沿主蝴蝶结 v21",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "b9fc8b5e4a519678f283c4cf0b2b3d0d3f5ce43e4b17aca4ffbe25f28eef8753",
+      "transform": {
+        "positionMm": [
+          -10,
+          -55,
+          82
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          -12
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bell",
+      "target": "bell",
+      "label": "空心贯通槽铃铛 v29",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "b0b285f008f6fefe9e6dabf87831f3755b9c1617b04d2940bddfbc8634ffc90b",
+      "transform": {
+        "positionMm": [
+          -13.11867536226639,
+          -69.67221401100709,
+          80
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          -12
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tail_left",
+      "target": "tail_left",
+      "label": "左侧内缘微拱贴身结带 v31",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "c0dd6e4e1ce84e4dfb6efbc9e29444e9fa75db6bf3d7ce5c0584d94539421af9",
+      "transform": {
+        "positionMm": [
+          -10,
+          -55,
+          82
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          -12
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tail_right",
+      "target": "tail_right",
+      "label": "右侧内缘微拱贴身结带 v31",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "8676705283cbfd0cb4f2ccc1cf1f76ff2c02688ad325c05497e3cd3d47806252",
+      "transform": {
+        "positionMm": [
+          -10,
+          -55,
+          82
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          -12
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [
+    {
+      "kind": "press_fit",
+      "budget_mm": 0.1,
+      "reason": "Integral 3mm locating pins in 2.9mm blind holes; 0.1mm diametral interference, 0.4mm end clearance",
+      "a": "bell",
+      "b": "sock_body"
+    },
+    {
+      "kind": "press_fit",
+      "budget_mm": 0.1,
+      "reason": "2.2mm short integral pin in 2.1mm blind socket, 0.1mm diametral interference and 0.3mm tip gap",
+      "a": "tail_left",
+      "b": "bow"
+    },
+    {
+      "kind": "press_fit",
+      "budget_mm": 0.1,
+      "reason": "2.2mm short integral pin in 2.1mm blind socket, 0.1mm diametral interference and 0.3mm tip gap",
+      "a": "tail_right",
+      "b": "bow"
+    }
+  ],
+  "updatedAt": "2026-11-27T01:56:32.261Z",
+  "parameters": {
+    "body": {
+      "body_height": 104,
+      "body_width": 156,
+      "body_depth": 112,
+      "opening_diameter": 100,
+      "floor_thickness": 4,
+      "wall_thickness": 3.2,
+      "cuff_total_height": 27,
+      "cuff_wrap_fraction": 0.6666666666666666,
+      "neck_outer_radius": 55,
+      "vertical_neck_start": 84,
+      "toe_fullness": 1,
+      "heel_fullness": 1,
+      "toe_projection_fraction": 0.58,
+      "heel_projection_fraction": 0.5,
+      "side_projection_fraction": 0.5,
+      "heel_transition_softness": 1,
+      "toe_transition_softness": 1,
+      "cuff_down_extension": 6,
+      "toe_peak_softening_mm": 2.2,
+      "toe_bottom_softening_mm": 1.2,
+      "locator_min_inner_wall": 2.5
+    },
+    "cuff": {
+      "cuff_height": 27,
+      "cuff_outer_radius": 66,
+      "cuff_rounding": 5.5,
+      "cuff_lip_radius": 58.5,
+      "cuff_lower_clearance": 0.3
+    },
+    "bow": {
+      "bow_width": 68,
+      "bow_depth": 10,
+      "bow_crease_depth": 0.8,
+      "bow_reference_span": 60,
+      "bow_soft_recess_depth": 3.2,
+      "bow_back_bulge": 6,
+      "bow_outer_roundness": 0.9,
+      "tail_pin_diameter": 2.2,
+      "tail_pin_projection": 1.8,
+      "tail_pin_root": 1.2,
+      "tail_pin_interference": 0.1,
+      "tail_pin_tip_gap": 0.3,
+      "tail_pin_leadin": 0.25,
+      "tail_pin_span": 32,
+      "tail_pin_plane_y": -7,
+      "tail_pin_cap_min": 1,
+      "tail_right_pin_inset": 0.7
+    },
+    "bell": {
+      "bell_radius": 12,
+      "bell_size_scale": 1.0666666666666667,
+      "bell_band_projection": 0.9,
+      "bell_band_height": 3.6,
+      "bell_band_rounding": 1.3,
+      "bell_mount_y": -15,
+      "bell_mount_z": -2,
+      "bell_wall_thickness": 1.6,
+      "bell_through_slot_width": 1.3,
+      "bell_end_hole_radius": 1.8,
+      "bell_slot_end_height": -4.8,
+      "bell_locator_diameter": 3,
+      "bell_locator_spacing": 17,
+      "bell_locator_start": 8,
+      "bell_locator_end": 18,
+      "bell_locator_leadin": 0.35,
+      "bell_bow_hole_clearance": 0.3,
+      "bell_body_hole_interference": 0.1,
+      "bell_hole_tip_gap": 0.4
+    },
+    "tail_left": {
+      "tail_left_thickness": 6.4,
+      "tail_left_edge_radius": 2.1,
+      "tail_left_plan_radius": 3.2,
+      "tail_left_notch_rounding": 4,
+      "tail_left_compact_edge_radius": 1.5,
+      "tail_left_outline_width": 17,
+      "tail_left_bottom_lift": 2.8,
+      "tail_left_reference_height": 22,
+      "tail_left_reference_width": 20,
+      "tail_left_pillow_width": 20,
+      "tail_left_pillow_height": 24,
+      "tail_left_body_lean": 0.28,
+      "tail_left_fullness_fraction": 0.6666666666666666,
+      "tail_left_inward_widening": 3,
+      "tail_left_inner_arch": 0.5
+    },
+    "tail_right": {
+      "tail_right_thickness": 6.4,
+      "tail_right_edge_radius": 2.1,
+      "tail_right_plan_radius": 3.2,
+      "tail_right_notch_rounding": 4,
+      "tail_right_compact_blend_radius": 1.2,
+      "tail_right_outline_width": 17,
+      "tail_right_bottom_lift": 2.8,
+      "tail_right_reference_height": 22,
+      "tail_right_reference_width": 20,
+      "tail_right_pillow_width": 20,
+      "tail_right_pillow_height": 24,
+      "tail_right_body_lean": 0.28,
+      "tail_right_fullness_fraction": 0.6666666666666666,
+      "tail_right_inward_widening": 3,
+      "tail_right_inner_arch": 0.5
+    }
+  }
+}

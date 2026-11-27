@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "coordinateFrame": "makit-world-z-up",
+  "placements": {},
+  "fits": [],
+  "steps": [
+    {
+      "title": "放稳袜身",
+      "parts": [
+        "stocking:sock_body"
+      ]
+    },
+    {
+      "title": "套入白色袜口",
+      "parts": [
+        "stocking:cuff"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "放好主蝴蝶结",
+      "note": "对齐主结两处穿孔和袜身盲孔，下方两处小盲孔用于结带定位。",
+      "parts": [
+        "stocking:bow"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "压入左侧结带短柱",
+      "note": "从前下方斜向上对准同侧主结盲孔，轻压到接触面贴合。",
+      "parts": [
+        "stocking:tail_left"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "压入右侧结带短柱",
+      "note": "保留右带自然背面，用上端短柱插入主结对应盲孔。",
+      "parts": [
+        "stocking:tail_right"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "压入铃铛定位柱",
+      "note": "铃铛两根柱穿过主结进入袜身盲孔。两类轻压配合均需按实际打印精度试配。",
+      "parts": [
+        "stocking:bell"
+      ],
+      "from": "-y"
+    }
+  ],
+  "updatedAt": "2026-11-27T01:51:43.727Z"
+}

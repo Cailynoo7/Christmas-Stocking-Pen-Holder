@@ -1,0 +1,249 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "mechanical",
+      "source": "default"
+    },
+    "form_factor": {
+      "value": "圣诞袜造型桌面笔筒",
+      "source": "user"
+    },
+    "opening_diameter_mm": {
+      "value": 100,
+      "source": "user"
+    },
+    "opening_interpretation": {
+      "value": "圆形开口净内径",
+      "source": "default"
+    },
+    "design_direction": {
+      "value": "严格参考上传图片：矮胖红色袜身、向左凸出的圆袜头、厚白色圆袜口、正面绿色蝴蝶结和金色铃铛；整体连续圆滑曲面",
+      "source": "user"
+    },
+    "overall_height_mm": {
+      "value": 125,
+      "source": "default"
+    },
+    "wall_mm": {
+      "value": 3.2,
+      "source": "default"
+    },
+    "manufacturing_method": {
+      "value": "首版外观模型，后续按FDM优化",
+      "source": "default"
+    },
+    "inner_cavity": {
+      "value": "标准圆柱空间，内径100mm，袜头实心不挖空",
+      "source": "user"
+    },
+    "fullness": {
+      "value": "袜头在收回一半的基础上向外延长一点，保留圆钝；后脚跟与左右侧仍保留50%凸出量，柔和过渡到竖直筒身",
+      "source": "user"
+    },
+    "cuff_wrap": {
+      "value": "白色袜口下方2/3高度包覆上延的红色筒口；上方1/3内壁与红色内壁齐平，内径100mm",
+      "source": "user"
+    },
+    "neck_transition": {
+      "value": "以v1为基础，重点调整白圈未覆盖的筒身至袜身过渡：从上向下曲率由小逐渐增大，柔和融入主体，白圈包覆段同心贴合",
+      "source": "user"
+    },
+    "toe_extension_mm": {
+      "value": 5.2,
+      "source": "default"
+    },
+    "version_policy": {
+      "value": "当前v32，保留v1至v31归档，后续新的交付继续递增版本号",
+      "source": "user"
+    },
+    "heel_transition": {
+      "value": "筒身后侧至鞋跟的过渡进一步拉缓，柔和连续，保留现有鞋跟凸出量",
+      "source": "user"
+    },
+    "toe_transition": {
+      "value": "袜头上方拐角进一步柔和，摊开急弯，向上衔接筒身、向下衔接圆袜头",
+      "source": "user"
+    },
+    "bow_design": {
+      "value": "主蝴蝶结左右最外侧比v20再多一点弧度，仍保留轻微外鼓，避免v20调整初期过量的向外鼓出，整体轮廓柔和圆润；下半部分以上半部分为基准上下镜像对称，宽阔浅凹逐渐过渡到圆润外沿。背面为自然曲面，布尔删除与袜身穿插；左右根部直接相连，球形铃铛无孔包络布尔贴合；主结保持v21。结带在v22基础上将离开袜身的鼓度收掉三分之一，继续贴合袜身，曲面更柔和；两条分别向彼此方向加宽，外侧不继续展开，保持独立分离，根部紧贴同侧主结下后方。结带相对的内侧曲线仅有一点点向彼此方向拱出的浅弧，不要内凹；右侧结带背面按自身造型形成自然曲面，只对自然接触袜身时的相交部分作布尔切除，其余背面保留自由起伏",
+      "source": "user"
+    },
+    "cuff_surface": {
+      "value": "白色袜口向下延长一点，外侧饱满且为连续弧面",
+      "source": "user"
+    },
+    "cuff_down_extension_mm": {
+      "value": 6,
+      "source": "default"
+    },
+    "cuff_height_mm": {
+      "value": 27,
+      "source": "default"
+    },
+    "toe_front_rounding": {
+      "value": "以v11比例为基础，放缓袜头尖端曲率最高的急弯，同时让前端底部过渡更平滑，不大幅挪动饱满位置；白圈和蝴蝶结不改",
+      "source": "user"
+    },
+    "cuff_position": {
+      "value": "白色圈口整体再下移一点",
+      "source": "user"
+    },
+    "cuff_additional_shift_mm": {
+      "value": 2,
+      "source": "default"
+    },
+    "bell_geometry": {
+      "value": "空心圆润球形铃铛，填掉旧下半部圆点及弯曲浅槽，改为从前下方沿底部通到后下方的一条贯通槽，前后端各有较大的圆形贯通孔，可透过槽看到内腔；腰部凸起环带增粗一倍；绿色件用无孔外包络布尔贴合，不进入空腔",
+      "source": "user"
+    },
+    "ribbon_thickness_mm": {
+      "value": 6.4,
+      "source": "user"
+    },
+    "ribbon_edge_radius_mm": {
+      "value": "连续曲面圆润边缘，不再单独设置固定圆角半径",
+      "source": "default"
+    },
+    "bow_recess_depth_mm": {
+      "value": 3.2,
+      "source": "default"
+    },
+    "bow_back_bulge_mm": {
+      "value": 6.0,
+      "source": "default"
+    },
+    "bow_outer_roundness_mm": {
+      "value": 0.9,
+      "source": "default"
+    },
+    "ribbon_fullness_fraction": {
+      "value": 0.6666666666666666,
+      "source": "user"
+    },
+    "ribbon_inward_widening_mm": {
+      "value": 3,
+      "source": "default"
+    },
+    "ribbon_inner_arch_mm": {
+      "value": 0.5,
+      "source": "default"
+    },
+    "ribbon_back_surface": {
+      "value": "右侧结带背面按结带自身造型形成自然圆润曲面，不强制整面贴在袜身上；只有自然接触且相交的部位才用布尔运算切除穿插，其余背面保留自由曲面",
+      "source": "user"
+    },
+    "bell_details": {
+      "value": "按参考图优化圆润球形铃铛，略放大、略外移；空心结构、前后贯通底槽及两端大圆孔，凸起腰环厚度加倍",
+      "source": "user"
+    },
+    "bow_connection": {
+      "value": "主蝴蝶结必须保持一个连通实体，不被铃铛分成两截",
+      "source": "user"
+    },
+    "bell_body_diameter_mm": {
+      "value": 25.6,
+      "source": "default"
+    },
+    "bell_forward_shift_mm": {
+      "value": 2,
+      "source": "default"
+    },
+    "bell_detail_method": {
+      "value": "真实空心球壳，槽和两端圆孔均贯通，填掉旧装饰圆点和弯曲浅槽",
+      "source": "user"
+    },
+    "bell_slot_geometry": {
+      "value": "槽从前面下方沿底部开到后面下方，前后两端为较大的圆形开孔，透过槽可见空心结构",
+      "source": "user"
+    },
+    "bell_wall_thickness_mm": {
+      "value": 1.6,
+      "source": "default"
+    },
+    "bell_slot_width_mm": {
+      "value": 1.3,
+      "source": "default"
+    },
+    "bell_slot_end_hole_diameter_mm": {
+      "value": 3.6,
+      "source": "default"
+    },
+    "bell_band_height_mm": {
+      "value": 3.6,
+      "source": "default"
+    },
+    "bell_band_thickening_factor": {
+      "value": 2,
+      "source": "user"
+    },
+    "bell_mounting": {
+      "value": "铃铛环带后方左右各有一根一体小圆柱定位柱，穿过蝴蝶结对应通孔插入袜身对应盲孔，起固定作用，不得穿透至笔筒内腔",
+      "source": "user"
+    },
+    "locator_pin_count": {
+      "value": 2,
+      "source": "user"
+    },
+    "locator_pin_diameter_mm": {
+      "value": 3,
+      "source": "default"
+    },
+    "locator_pin_length_mm": {
+      "value": 10,
+      "source": "default"
+    },
+    "locator_bow_hole_diameter_mm": {
+      "value": 3.3,
+      "source": "default"
+    },
+    "locator_body_hole_diameter_mm": {
+      "value": 2.9,
+      "source": "default"
+    },
+    "locator_min_inner_wall_mm": {
+      "value": 2.5,
+      "source": "default"
+    },
+    "locator_fit": {
+      "value": "默认PLA轻压入定位：3mm柱与2.9mm袜身盲孔，主结孔3.3mm，柱端留0.4mm间隙，实际松紧需按打印精度试配",
+      "source": "default"
+    },
+    "tail_mounting": {
+      "value": "两个结带上端分别有一根一体短圆柱，插入主蝴蝶结对应盲孔定位固定，不需要很长；右侧短柱隐藏在接触区域内，装配后不外露",
+      "source": "user"
+    },
+    "tail_locator_count": {
+      "value": 2,
+      "source": "user"
+    },
+    "tail_pin_diameter_mm": {
+      "value": 2.2,
+      "source": "default"
+    },
+    "tail_pin_projection_mm": {
+      "value": 1.8,
+      "source": "default"
+    },
+    "tail_pin_socket_depth_mm": {
+      "value": 2.1,
+      "source": "default"
+    },
+    "tail_pin_cap_min_mm": {
+      "value": 1.0,
+      "source": "default"
+    },
+    "tail_pin_fit": {
+      "value": "默认PLA轻压配合：定位柱直径2.2mm，主结盲孔直径2.1mm，柱端导角0.25mm，端隙0.3mm；按实际打印精度试配",
+      "source": "default"
+    },
+    "right_tail_pin_visibility": {
+      "value": "右侧结带短柱向接触区域内收，装配后不露出，主结对应盲孔同步调整",
+      "source": "user"
+    },
+    "right_tail_pin_inset_mm": {
+      "value": 0.7,
+      "source": "default"
+    }
+  },
+  "open_questions": []
+}

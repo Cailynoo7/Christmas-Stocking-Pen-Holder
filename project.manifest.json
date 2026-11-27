@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "圣诞袜笔筒",
+  "title": "Christmas Stocking Pen Holder",
+  "summary": "A Christmas stocking-shaped pen holder that brings festive cheer to your desk while keeping pens, pencils, and small supplies organized.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}
