@@ -5,6 +5,12 @@
 .DS_Store
 *.tmp-*
 *.old-*
+*.kicad_prl
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+fp-info-cache
 
 /workspace/cad-workbench/
 /workspace/scratch/
